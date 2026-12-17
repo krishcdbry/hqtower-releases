@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a bug, crash, or provider parsing issue in HQ Tower.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue!
+        - **Security vulnerability?** Please do **not** open a public issue — use [Private Security Advisories](https://github.com/krishcdbry/hqtower-releases/security/advisories/new) instead.
+        - **Privacy reminder:** Before attaching screenshots or logs, please redact any private repository names, local folder paths, or personal data.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: HQ Tower Version
+      description: Run `/Applications/HQTower.app/Contents/Helpers/hqtower --version` or check About HQ Tower.
+      placeholder: "0.2.0 (2)"
+    validations:
+      required: true
+
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS Version & Hardware
+      placeholder: "macOS 15.x on Apple M3 Pro"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: providers
+    attributes:
+      label: Affected Provider(s)
+      options:
+        - label: Claude Code
+        - label: ChatGPT / Codex
+        - label: Antigravity
+        - label: Local Git metadata
+        - label: Floor UI / Menu Bar / Updates
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open HQ Tower...
+        2. Click on...
+        3. Observe...
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I have checked any screenshots or logs to remove private project names or local paths.
+          required: true

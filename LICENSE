@@ -1,0 +1,52 @@
+HQ Tower End-User License Agreement (Freeware)
+
+Copyright (c) 2026 Krish (https://krishcdbry.com)
+All rights reserved.
+
+1. GRANT OF LICENSE
+Subject to the terms of this License, Krish ("Licensor") grants you a free,
+non-exclusive, non-transferable, revocable license to download, install, and
+use unmodified official signed binary releases of HQ Tower (including its
+bundled `hqtower` command-line helper) on macOS computers that you own or
+control, for both personal and commercial use.
+
+2. RESTRICTIONS
+Except as expressly permitted by applicable law or with prior written consent
+from the Licensor, you may not:
+  (a) redistribute, resell, rent, lease, sublicense, or host mirror copies of
+      the HQ Tower binaries or installers;
+  (b) modify, adapt, translate, reverse engineer, decompile, or disassemble
+      the software or attempt to derive its source code;
+  (c) remove, alter, or obscure any copyright notices, code signatures, or
+      proprietary markings; or
+  (d) use the "HQ Tower" name, icon, or branding in a way that suggests
+      endorsement or impersonates official builds.
+
+3. OWNERSHIP
+HQ Tower, its source code, visual assets, and branding remain the exclusive
+property of the Licensor. This License grants you permission to use the
+software and does not transfer any ownership or intellectual property rights.
+
+4. THIRD-PARTY SOFTWARE
+Official release builds of HQ Tower bundle Sparkle 2.11.0 for cryptographically
+signed application updates. Third-party components remain subject to their
+respective open-source licenses as documented in THIRD-PARTY-NOTICES.md.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. YOU USE THE SOFTWARE
+AT YOUR OWN RISK.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+This License terminates automatically if you fail to comply with its terms.
+Upon termination, you must cease using and delete all copies of the software.
+
+8. CONTACT
+For licensing inquiries, contact Krish at https://krishcdbry.com.

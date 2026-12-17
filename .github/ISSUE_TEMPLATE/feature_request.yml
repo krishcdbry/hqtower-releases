@@ -1,0 +1,24 @@
+name: Feature or Provider Request
+description: Suggest a new AI provider, floor capability, or workflow improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for HQ Tower or another local AI agent provider you'd like to see supported? Let us know below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem would this solve?
+      placeholder: "I run Cursor / Gemini CLI alongside Claude Code and want to see all of them on the same floor..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution or Provider Details
+      description: If requesting a new provider, mention where it stores local session state on macOS (if known).
+    validations:
+      required: true
